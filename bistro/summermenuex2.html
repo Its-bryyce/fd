@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Goose Bistro Summer Menu</title>
+<link href="https://fonts.googleapis.com/css?family=Marko+One" rel="stylesheet">
+<style>
+  body {
+    font-family: Georgia, serif;
+    font-size: 100%;
+    line-height: 1.75em;
+    margin: 0 auto;
+    max-width: 52em;
+    padding: 0 1em;
+    background-color: #315555;
+    color: #fffaf0;
+  }
+  header {
+    padding: 2em 1em;
+    background-color: rgb(255 255 255 / .5);
+    color: #152d2d;
+  }
+  h1 {
+    font: bold 1.5em "Marko One", Georgia, serif;
+    color: #152d2d;
+    text-shadow: .05em .05em .1em #fff8e8;
+    line-height: 1.35;
+  }
+  h2 {
+    font-size: 1em;
+    text-transform: uppercase;
+    letter-spacing: .5em;
+    color: hsl(38 100% 56%);
+  }
+  dt {
+    font-weight: bold;
+    color: #fff8e8;
+  }
+  strong { font-style: italic; }
+  dt strong { color: #ffad21; }
+  #info p { font-style: italic; }
+  .price {
+    font-family: Georgia, serif;
+    font-style: italic;
+    color: #ffe0a6;
+  }
+  .label {
+    font-weight: bold;
+    font-variant: small-caps;
+    font-style: normal;
+  }
+  p.warning, sup {
+    font-size: small;
+    color: #ffe0a6;
+  }
+  h1, h2, #info { text-align: center; }
+  h2 + p {
+    text-align: center;
+    font-style: italic;
+  }
+  body {
+    background-image: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAADAAAAAwCAYAAABXAvmHAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAKTSURBVGhD7ZhvT9swEMZh2h+0FRCDCUo1Rqex7/8N+AJ7uS/AtA6SRqSU0PTV3fScF5qdUnIOcXnjnxSBzk5qn++es721FYlEIpFIZAUz7xDdHRJlI1r8/vzfA/v19Qf9zovDzK+I5p+YZ195MTmrBsqTyfv68zixZXrBRXLC/OON/tbGkUGV+ZhnVwd8eflatzfBzNtE2R6X+bmbOG/rPsFxXs9GmAD+1+0WMHCZ+GJyZp18L2DpJaZ7imciekeLP1/wV7f1jnheErLfH8MKYBLB80LCpifPa5h/vpVw6hiSrTDPj2j266O29wnRdJeKdKjtz0aWGGqzAcUIkg8id7OrA20PAXMyoIfpqbZ3RuQORcojNiUUHqanLuGzEfPtvu7zFPJ7fUkrkhaD0PYmHutDkQ7hSanAeP/+5tglqE1lpL/npNfiEz6uuE13tR3IPkmksj2Peg0jq3TCY/CctteBikHNtF0jklrm59reCasqWCZqHZiEYpl80/ZOWBPK2o+W6Xdta8LarxV4DJ7Tds2/Krqj7XUwQUxU2zWyY12mF9reCUgh1ETbNZZKba20smEs87G2d8IqaVIvZLWapbKtvY6PdLcih48iOdH2JpDsbpC3+1Xhc4UwGYgYtCR5hTu93R1qeyd8FUH6398c4x0kImIZmm7Jowqr8plxA0gG2h6C6oCj7c8iyEfXEMxZwT5cI6ijRMM9NmS+IHfc9+254o2ojCtYrRsyXzaxwoJcWvV4FSKqhbMDZXu6LRhVrFoq9FOsVnQDnte4q5Dq3tNPs2WrUKRDdz4IGPMW5NSFgUgFnh/JXWhDjkg/nAdwf1rm43UHnxcDnsQAZUVQfV0VXj3YFGKCLTvWSCQSiUSs/AWpCL496GizDQAAAABJRU5ErkJggg==");
+    background-repeat: repeat;
+    background-position: top center;
+    background-attachment: fixed;
+  }
+  header {
+    background-image: url("data:image/png;base64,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"),
+      linear-gradient(rgb(152 170 170 / 55%), rgb(152 170 170 / 55%)),
+      url("blackgoose.png");
+    background-repeat: no-repeat, no-repeat, no-repeat;
+    background-position: 3em bottom, center, center;
+    background-size: 70px auto, cover, contain;
+  }
+</style>
+</head>
+<body>
+
+<header id="info">
+<h1>Black Goose Bistro &bull; Summer Menu</h1>
+
+<p>Baker's Corner, Seekonk, Massachusetts<br>
+<span class="label">Hours: Monday through Thursday:</span> 11 to 9, <span class="label">Friday and Saturday;</span> 11 to midnight</p>
+</header>
+
+<div id="appetizers">
+<h2>Appetizers</h2>
+<p>This season, we explore the spicy flavors of the southwest in our appetizer collection.</p>
+
+<dl>
+<dt>Black bean purses</dt>
+<dd>Spicy black bean and a blend of mexican cheeses wrapped in sheets of phyllo and baked until golden. <span class="price">$3.95</span></dd>
+
+<dt class="newitem">Southwestern napoleons with lump crab &mdash; <strong>new item!</strong></dt>
+<dd>Layers of light lump crab meat, bean and corn salsa, and our handmade flour tortillas. <span class="price">$7.95</span></dd>
+</dl>
+</div>
+
+<div id="entrees">
+<h2>Main courses</h2>
+<p>Big, bold flavors are the name of the game this summer. Allow us to assist you with finding the perfect wine.</p>
+
+<dl>
+<dt class="newitem">Jerk rotisserie chicken with fried plantains &mdash; <strong>new item!</strong></dt>
+<dd>Tender chicken slow-roasted on the rotisserie, flavored with spicy and fragrant jerk sauce and served with fried plantains and fresh mango. <strong>Very spicy.</strong> <span class="price">$12.95</span></dd>
+
+<dt>Shrimp sate kebabs with peanut sauce</dt>
+<dd>Skewers of shrimp marinated in lemongrass, garlic, and fish sauce then grilled to perfection. Served with spicy peanut sauce and jasmine rice. <span class="price">$12.95</span></dd>
+
+<dt>Grilled skirt steak with mushroom fricasee</dt>
+<dd>Flavorful skirt steak marinated in Asian flavors grilled as you like it<sup>*</sup>. Served over a blend of sauteed wild mushrooms with a side of blue cheese mashed potatoes. <span class="price">$16.95</span></dd>
+</dl>
+
+</div>
+
+<p class="warning"><sup>*</sup> We are required to warn you that undercooked food is a health risk.</p>
+
+</body>
+</html>

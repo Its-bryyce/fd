@@ -1,0 +1,152 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=DM+Serif+Display&display=swap");
+
+body {
+  margin: 0;
+  background: #f8f5ed;
+  color: #24372e;
+  font-family: "DM Sans", Arial, sans-serif;
+  line-height: 1.65;
+}
+
+.site-header, main, footer {
+  max-width: 69em;
+  margin: 0 auto;
+  padding: 1.25em;
+}
+
+.site-header {
+  border-bottom: 1px solid #b9c5b9;
+}
+
+.brand {
+  display: inline-block;
+  margin-bottom: .4em;
+  color: #17382d;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.65em;
+  text-decoration: none;
+}
+
+nav a {
+  display: inline-block;
+  padding: .25em .55em;
+}
+
+a {
+  color: #245443;
+}
+
+a:hover, a:focus {
+  color: #843912;
+  text-decoration-thickness: 2px;
+}
+
+a:focus {
+  outline: 2px solid #843912;
+  outline-offset: 3px;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+main {
+  min-height: 23em;
+}
+
+h1, h2 {
+  color: #17382d;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+h1 {
+  margin: .3em 0;
+  font-size: 2.9em;
+}
+
+h2 {
+  margin: .85em 0 .35em;
+  font-size: 1.55em;
+}
+
+p {
+  max-width: 62ch;
+}
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2em;
+  padding: 1em 0;
+}
+
+.hero div, .hero-photo {
+  flex: 1 1 20em;
+}
+
+.hero-photo {
+  position: relative;
+  margin: 0;
+}
+
+.hero-photo::after {
+  position: absolute;
+  top: .65em;
+  right: .65em;
+  bottom: .65em;
+  left: .65em;
+  border: 1px solid #fff;
+  border-radius: .5em;
+  content: "";
+  pointer-events: none;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .65em;
+}
+
+.button {
+  display: inline-block;
+  padding: .5em 1em;
+  border-radius: .4em;
+  background: #245443;
+  color: #fff;
+  text-decoration: none;
+}
+
+.button:hover, .button:focus {
+  background: #17382d;
+  color: #fff;
+}
+
+.quick-links, .pet-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.pet-list article {
+  flex: 1 1 14em;
+  padding: .9em;
+  border: 1px solid #b9c5b9;
+  border-radius: .65em;
+  background: #fff;
+}
+
+.pet-list img {
+  height: 13em;
+  object-fit: cover;
+}
+
+footer {
+  border-top: 1px solid #b9c5b9;
+  font-size: .9em;
+}
+
